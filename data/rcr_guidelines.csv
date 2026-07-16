@@ -1,0 +1,9 @@
+tumor_type,onset_repopulation_days,k_gy_per_day,max_recommended_gap_days,action_beyond_max,reference
+Head and Neck (SCC),21,0.6,3,"Compensate with additional fractions or dose escalation; consider hyperfractionation/BID","RCR Radiotherapy Dose-Fractionation 4th Ed."
+Cervix,7,0.9,3,"Compensate promptly; overall treatment time is critical","RCR / ICRU 89"
+Lung (NSCLC),21,0.64,5,"Compensate if gap exceeds 5 treatment days","RCR Guidelines"
+Prostate,0,0.0,10,"Minimal repopulation effect; gaps generally tolerated","RCR Guidelines"
+Breast,0,0.0,10,"Minimal repopulation effect; gaps generally tolerated","RCR Guidelines"
+Glioblastoma,0,0.0,5,"Complete course as soon as possible","RCR Guidelines"
+Medulloblastoma,21,0.5,3,"Compensate; CSI courses are highly time-sensitive","RCR Guidelines"
+Esophagus,21,0.6,5,"Compensate with additional fractions","RCR Guidelines"

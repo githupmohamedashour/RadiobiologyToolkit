@@ -1,0 +1,9 @@
+tumor_type,alpha_beta_gy,tcd50_gy,gamma50,tk_days,k_gy_per_day,reference
+Prostate,1.5,70.0,2.0,0,0.0,"Fowler 2001"
+Head and Neck (SCC),10.0,65.0,1.8,21,0.6,"Withers 1988; RCR Guidelines"
+Cervix,10.0,70.0,1.5,7,0.9,"ICRU 89"
+Lung (NSCLC),10.0,84.0,1.5,21,0.64,"Mehta 2001"
+Breast,4.0,60.0,2.0,0,0.0,"START Trials"
+Glioblastoma,10.0,60.0,1.0,0,0.0,"Joiner & van der Kogel"
+Medulloblastoma,10.0,54.0,2.0,21,0.5,"Joiner & van der Kogel"
+Esophagus,10.0,65.0,1.5,21,0.6,"RCR Guidelines"

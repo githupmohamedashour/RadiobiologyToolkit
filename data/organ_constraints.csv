@@ -1,0 +1,17 @@
+organ,alpha_beta_gy,tolerance_eqd2_gy,dose_metric,endpoint,reference
+Spinal Cord,2.0,50.0,Max,"Myelopathy <0.2% (serial organ, point/max dose driven)",QUANTEC
+Brainstem,2.0,54.0,Max,"Necrosis <5% (serial organ, point/max dose driven)",QUANTEC
+Optic Chiasm,1.75,55.0,Max,"Optic neuropathy <3% (serial organ, point/max dose driven)",QUANTEC
+Optic Nerve,1.75,55.0,Max,"Optic neuropathy <3% (serial organ, point/max dose driven)",QUANTEC
+Lens,1.2,10.0,Max,"Cataract (point dose driven)",Emami 1991
+Brachial Plexus,2.0,60.0,Max,"Plexopathy <5% (serial organ, point/max dose driven)",QUANTEC
+Lung,3.0,60.0,Mean,"Pneumonitis (parallel organ, mean dose driven)",QUANTEC
+Heart,3.0,45.0,Mean,"Pericarditis/cardiac events (parallel organ, mean dose driven)",QUANTEC
+Kidney,2.5,28.0,Mean,"Nephropathy, bilateral (parallel organ, mean dose driven)",QUANTEC
+Rectum,3.0,75.0,Max,"Grade >=3 late toxicity (high-dose region driven)",QUANTEC
+Bladder,3.0,80.0,Max,"Grade >=3 late toxicity (high-dose region driven)",QUANTEC
+Parotid,3.0,26.0,Mean,"Xerostomia (parallel organ, mean dose driven)",QUANTEC
+Mandible,3.5,70.0,Max,"Osteoradionecrosis (point dose driven)",Emami 1991
+Skin,2.0,70.0,Max,"Necrosis/ulceration (point dose driven)",Emami 1991
+Small Bowel,3.0,60.0,Max,"Obstruction/perforation (serial-like, high-dose region driven)",QUANTEC
+Larynx,3.0,66.0,Mean,"Edema/dysfunction (mean dose commonly used)",QUANTEC
